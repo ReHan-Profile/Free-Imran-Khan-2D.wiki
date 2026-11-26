@@ -4,7 +4,8 @@ Welcome to the Free-Imran-Khan-2D wiki!
 PLAY NOW: https://rehan-profile.github.io/Free-Imran-Khan-2D/
 
 ## Game Story
-Imran Khan ko Adiala Jail se azad karana hai.
+عمران خان کی رہائی اور انصاف کی فراہمی کی اس جدوجہد میں ہمارا ساتھ دیں
+✊ Unite with us for Imran Khan's freedom and justice.
 
 ## Controls
 - SPACE / TAP = Jump
